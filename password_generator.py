@@ -17,3 +17,7 @@ print("Password:", p1)
 print("Length:", len(p1))
 print("Password:", p2)
 print("Length:", len(p2))
+Password: zAi1lJ0z
+Length: 8
+Password: d04fiFjnrbEK
+Length: 12
